@@ -137,3 +137,5 @@ of Paragraph 23.
 
 The Zenodo reference above identifies the earlier publication.
 Version 0.2.0 is a GitHub documentation update.
+
+**If not me, who? If not today, when?**
