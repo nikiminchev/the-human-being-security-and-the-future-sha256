@@ -138,4 +138,10 @@ of Paragraph 23.
 The Zenodo reference above identifies the earlier publication.
 Version 0.2.0 is a GitHub documentation update.
 
+## Development environment
+
+This work is developed on Linux: Fedora Linux with the XFCE desktop environment (main work machine, zephyrus), with heavy computations on a home compute server (white-server).
+
+The author also hopes to move his smartphone to a **Jolla** phone: a European, Linux-based device (Sailfish OS) with user-replaceable modules, including a replaceable back cover and battery. A specific wish for such a device: two cameras placed far apart on the body, allowing software-based determination of the distance to objects (wide-baseline stereo depth).
+
 **If not me, who? If not today, when?**
